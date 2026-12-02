@@ -1,0 +1,11 @@
+{
+  "name": "dial",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DBT skills in 5–10 minute lessons. Offline phone app.",
+  "scripts": {
+    "start": "node serve.js",
+    "test": "node --test test/*.test.js"
+  },
+  "type": "module"
+}
